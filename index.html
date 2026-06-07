@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Learning Journey | Hành trình Phát triển Năng lực Số</title>
+    <meta name="description" content="Portfolio học thuật trình bày hành trình phát triển năng lực số và ứng dụng trí tuệ nhân tạo trong học tập. Môn học Nhập môn Công nghệ số và Ứng dụng AI.">
+    <meta name="author" content="Sinh viên">
+    <meta property="og:title" content="Digital Learning Journey Portfolio">
+    <meta property="og:description" content="Hành trình phát triển năng lực số và ứng dụng trí tuệ nhân tạo.">
+    <meta property="og:type" content="website">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+    <!-- Header -->
+    <header class="header sticky" id="header">
+        <div class="container header-content">
+            <a href="#" class="logo">Edu<span class="highlight">Portfolio</span></a>
+            <nav class="nav" aria-label="Main Navigation">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link">Trang chủ</a></li>
+                    <li><a href="#profile" class="nav-link">Hồ sơ học tập</a></li>
+                    <li><a href="#goals" class="nav-link">Mục tiêu</a></li>
+                    <li><a href="#journey" class="nav-link">Hành trình</a></li>
+                    <li><a href="#skills" class="nav-link">Kỹ năng</a></li>
+                    <li><a href="#resources" class="nav-link">Tài liệu</a></li>
+                    <li><a href="#reflection" class="nav-link">Tổng kết</a></li>
+                </ul>
+            </nav>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle Dark Mode">
+                <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+            </button>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                <span class="hamburger"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="hero-bg-elements">
+                <div class="glow-orb orb-1"></div>
+                <div class="glow-orb orb-2"></div>
+            </div>
+            <div class="container hero-container">
+                <div class="hero-content reveal fade-up">
+                    <h2 class="greeting">Xin chào, tôi là Nguyễn Trọng Linh</h2>
+                    
+                    <div class="typing-container">
+                        <span class="typing-text" id="typingText"></span><span class="cursor">|</span>
+                    </div>
+                    
+                    <p class="hero-subtitle">Hành trình phát triển năng lực số và ứng dụng trí tuệ nhân tạo trong học tập.</p>
+
+                    <div class="student-info">
+                        <div class="info-badge">Ngành: <span class="fw-600">Kỹ thuật Máy tính</span></div>
+                    </div>
+
+                    <div class="hero-actions">
+                        <a href="#journey" class="btn btn-primary">Khám phá hành trình</a>
+                        <a href="#resources" class="btn btn-secondary">Xem tài liệu</a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal fade-left">
+                    <div class="avatar-container">
+                        <img src="img/avt.jpg" alt="Ảnh đại diện sinh viên" class="avatar" id="heroAvatar" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'><circle cx=\'50\' cy=\'50\' r=\'50\' fill=\'%23813C4E\'/><text x=\'50\' y=\'55\' font-family=\'Arial\' font-size=\'40\' fill=\'white\' text-anchor=\'middle\' dy=\'.3em\'>SV</text></svg>'">
+                        <div class="floating-badge badge-1">UI/UX</div>
+                        <div class="floating-badge badge-2">AI Tools</div>
+                        <div class="floating-badge badge-3">Digital Skills</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learning Profile Section -->
+        <section id="profile" class="profile section bg-light">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <h2 class="section-title">Learning Profile</h2>
+                    <p class="section-desc">Giới thiệu tổng quan về bản thân và định hướng học tập trong kỷ nguyên số.</p>
+                </div>
+                
+                <div class="bento-grid">
+                    <div class="bento-item intro-card reveal fade-up">
+                        <div class="card-icon">👋</div>
+                        <h3>Giới thiệu bản thân</h3>
+                        <p>Thông qua môn học <strong>Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo</strong>, tôi đã khám phá và phát triển niềm đam mê với việc ứng dụng công cụ kỹ thuật số mới nhất để tối ưu hóa việc học và công việc hàng ngày.</p>
+                        <div class="mini-profile">
+                            <img src="img/avt.jpg" alt="Avatar mini" class="avatar-mini" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'><circle cx=\'50\' cy=\'50\' r=\'50\' fill=\'%23813C4E\'/></svg>'">
+                            <div>
+                                <strong>Chuyên ngành</strong>
+                                <span>Kỹ thuật Máy tính</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bento-item hobbies-card reveal fade-up" style="transition-delay: 100ms;">
+                        <div class="card-icon">🎯</div>
+                        <h3>Sở thích & Điểm mạnh</h3>
+                        <ul class="custom-list">
+                            <li>Nghiên cứu kiến trúc máy tính</li>
+                            <li>Kỹ năng tra cứu tài liệu khoa học</li>
+                            <li>Tư duy phản biện và giải quyết vấn đề</li>
+                            <li>Tối ưu hóa quy trình với AI</li>
+                        </ul>
+                    </div>
+
+                    <div class="bento-item future-card reveal fade-up" style="transition-delay: 200ms;">
+                        <div class="card-icon">🚀</div>
+                        <h3>Mục tiêu nghề nghiệp & Định hướng</h3>
+                        <p>Trở thành một kỹ sư phần cứng và hệ thống nhúng có tư duy ứng dụng AI. Tôi mong muốn tham gia vào thiết kế các vi mạch thông minh phục vụ cho thiết bị y tế IoT, mang lại giá trị thực tiễn cao cho xã hội.</p>
+                    </div>
+
+                    <div class="bento-item ai-card reveal fade-up" style="transition-delay: 300ms;">
+                        <div class="card-icon">🤖</div>
+                        <h3>Vai trò AI trong học tập</h3>
+                        <p>Trí tuệ nhân tạo không chỉ là công cụ, mà còn là "người đồng hành". Nó giúp tôi viết prompt hiệu quả để giải thích các khái niệm phức tạp (như Đại số tuyến tính, Vật lý), tóm tắt tài liệu, và nâng cao hiệu suất làm việc nhóm.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learning Goals Section -->
+        <section id="goals" class="goals section">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <h2 class="section-title">Learning Goals</h2>
+                    <p class="section-desc">Lộ trình và các mục tiêu cụ thể để đạt được thành công trong môn học và tương lai.</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item reveal fade-right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Mục tiêu ngắn hạn</h3>
+                            <span class="timeline-date">Trong học kỳ này</span>
+                            <p>Hoàn thành xuất sắc môn Nhập môn Công nghệ số. Nắm vững các công cụ số cơ bản, nâng cao kỹ năng tìm kiếm thông tin khoa học theo chuẩn CRAAP, và áp dụng thành thạo AI (như ChatGPT, Gemini) vào việc học thuật hằng ngày.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal fade-left">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Mục tiêu trung hạn</h3>
+                            <span class="timeline-date">1 - 2 năm tới</span>
+                            <p>Phát triển chuyên sâu kỹ năng chuyên ngành Kỹ thuật Máy tính. Tham gia các dự án mã nguồn mở, sử dụng thành thạo các công cụ làm việc nhóm như GitHub, Discord. Tuân thủ nghiêm ngặt tính liêm chính học thuật trong nghiên cứu.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item reveal fade-right">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <h3>Mục tiêu dài hạn</h3>
+                            <span class="timeline-date">Sau khi tốt nghiệp</span>
+                            <p>Trở thành chuyên gia công nghệ số (Future Technology Professional). Đóng góp vào ngành vi mạch bán dẫn và tạo ra các sản phẩm IoT có tính ứng dụng cao, tích hợp AI mạnh mẽ để tự động hóa hệ thống.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learning Journey (Milestones) -->
+        <section id="journey" class="journey section bg-light">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <h2 class="section-title">Learning Journey</h2>
+                    <p class="section-desc">Roadmap phát triển năng lực qua 6 cột mốc học tập thực tiễn.</p>
+                </div>
+
+                <!-- Milestone 1 -->
+                <article class="milestone-card reveal fade-up" id="milestone-1">
+                    <div class="milestone-header">
+                        <span class="milestone-badge">Learning Milestone 01</span>
+                        <h3 class="milestone-title">Bài tập 1 - Bài 1:<br>Máy tính và các thiết bị ngoại vi</h3>
+                    </div>
+                    
+                    <div class="milestone-body">
+                        <div class="accordion">
+                            <div class="accordion-item active">
+                                <div class="accordion-header">
+                                    <h4>Tổng quan dự án</h4>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-content">
+                                    <div class="grid-2-col">
+                                        <div>
+                                            <h5>1. Giới thiệu</h5>
+                                            <p>Cột mốc đầu tiên trong hành trình tập trung vào việc quản lý không gian làm việc số cá nhân trên hệ điều hành. Đây là kỹ năng nền tảng giúp làm việc hiệu quả và không bị thất lạc dữ liệu.</p>
+                                            <h5>2. Mục tiêu học tập</h5>
+                                            <p>Làm chủ File Explorer, biết cách tổ chức một hệ thống thư mục khoa học. Thành thạo các thao tác cơ bản và hiểu rõ vòng đời của một tệp tin (tạo, di chuyển, xóa, khôi phục).</p>
+                                        </div>
+                                        <div>
+                                            <h5>3. Kiến thức đạt được</h5>
+                                            <p>Kiến thức về cây thư mục (directory tree), đường dẫn tuyệt đối/tương đối, và sự khác biệt giữa việc xóa tạm thời (vào Recycle Bin) và xóa vĩnh viễn.</p>
+                                            <h5>4. Nội dung chính</h5>
+                                            <p>Tạo thư mục "ThucHanh_[TenBan]", thực hiện tạo file văn bản "GhiChu.txt", đổi tên file để phân loại mức độ quan trọng. Di chuyển file vào thư mục con "TaiLieu", và thực hành tính năng khôi phục từ thùng rác.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item">
+                                <div class="accordion-header">
+                                    <h4>Quá trình & Kết quả</h4>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-content">
+                                    <div class="grid-2-col">
+                                        <div>
+                                            <h5>5. Quá trình thực hiện</h5>
+                                            <p>Sử dụng tổ hợp phím Windows + E để mở File Explorer. Khởi tạo cây thư mục thực hành trên ổ D. Sử dụng các lệnh Copy/Paste, Cut, và Shift+Delete để thao tác quản lý dữ liệu.</p>
+                                            <h5>6. Công cụ sử dụng</h5>
+                                            <p>Hệ điều hành Windows, File Explorer, các tổ hợp phím tắt (Shortcuts).</p>
+                                        </div>
+                                        <div>
+                                            <h5>7. Kết quả đạt được</h5>
+                                            <p>Xây dựng thành công một quy trình lưu trữ cá nhân logic. Tốc độ tìm kiếm và xử lý tệp tin trên máy tính tăng lên đáng kể, tránh được tình trạng Desktop lộn xộn.</p>
+                                            <h5>10. Bài học rút ra</h5>
+                                            <p>Ngăn nắp trong không gian số giúp tiết kiệm hàng giờ đồng hồ tìm kiếm dữ liệu. Một tệp tin được đặt tên đúng quy chuẩn sẽ phát huy tác dụng rất lớn trong các dự án dài hạn.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="milestone-footer">
+                            <h5>9. Tài liệu liên quan</h5>
+                            <button class="btn btn-primary open-pdf-btn" data-pdf="Baitap/bai1.pdf" data-title="Bài tập 1 - Máy tính và thiết bị ngoại vi">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                Mở tài liệu PDF
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Milestone 2 -->
+                <article class="milestone-card reveal fade-up" id="milestone-2">
+                    <div class="milestone-header">
+                        <span class="milestone-badge">Learning Milestone 02</span>
+                        <h3 class="milestone-title">Bài tập 2 - Bài 2:<br>Khai thác dữ liệu và thông tin</h3>
+                    </div>
+                    
+                    <div class="milestone-body">
+                        <div class="accordion">
+                            <div class="accordion-item active">
+                                <div class="accordion-header">
+                                    <h4>Tổng quan dự án</h4>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-content">
+                                    <div class="grid-2-col">
+                                        <div>
+                                            <h5>1. Giới thiệu</h5>
+                                            <p>Kỹ năng tìm kiếm và xác thực thông tin đóng vai trò then chốt trong nghiên cứu. Cột mốc này tập trung lập báo cáo tìm kiếm học thuật về "Ứng dụng vi mạch bán dẫn trong y tế thông minh".</p>
+                                            <h5>2. Mục tiêu học tập</h5>
+                                            <p>Biết cách sử dụng các cơ sở dữ liệu học thuật. Áp dụng chuẩn đánh giá độ tin cậy để phân loại tạp chí khoa học, sách chuyên khảo, và báo cáo ngành.</p>
+                                        </div>
+                                        <div>
+                                            <h5>3. Kiến thức đạt được</h5>
+                                            <p>Hiểu về phân loại nguồn tài liệu (Q1 Journals, Monographs). Nắm vững tiêu chí đánh giá độ tin cậy của thông tin và quy tắc trích dẫn chuẩn Harvard.</p>
+                                            <h5>4. Nội dung chính</h5>
+                                            <p>Thu hẹp phạm vi tìm kiếm vào từ khóa "Biomedical microchips". Lập bảng đánh giá ưu nhược điểm của 11 nguồn tài liệu từ Nature Electronics, IEEE, WHO, và McKinsey.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item">
+                                <div class="accordion-header">
+                                    <h4>Quá trình & Kết quả</h4>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-content">
+                                    <div class="grid-2-col">
+                                        <div>
+                                            <h5>5. Quá trình thực hiện</h5>
+                                            <p>Sử dụng các hệ thống tra cứu chuyên ngành. Đọc lướt (skimming) và chắt lọc các tài liệu chất lượng cao, sau đó hệ thống hóa thành báo cáo kèm theo danh mục tham khảo chuẩn format.</p>
+                                            <h5>6. Công cụ sử dụng</h5>
+                                            <p>Google Scholar, PubMed, IEEE Xplore, Mendeley/Zotero (hỗ trợ trích dẫn).</p>
+                                        </div>
+                                        <div>
+                                            <h5>7. Kết quả đạt được</h5>
+                                            <p>Một bản báo cáo khoa học hoàn chỉnh, phân tích sắc bén sự khác biệt giữa tài liệu học thuật (thực nghiệm sâu sắc) và báo cáo công nghiệp (mang tính thực tiễn thị trường).</p>
+                                            <h5>10. Bài học rút ra</h5>
+                                            <p>Không phải mọi kết quả trên Internet đều có thể dùng để nghiên cứu. Tính cập nhật và sự bình duyệt (peer-review) là bảo chứng cho chất lượng khoa học.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="milestone-footer">
+                            <h5>9. Tài liệu liên quan</h5>
+                            <button class="btn btn-primary open-pdf-btn" data-pdf="Baitap/bai2.pdf" data-title="Bài tập 2 - Khai thác dữ liệu">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                Mở tài liệu PDF
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Milestone 3 -->
+                <article class="milestone-card reveal fade-up" id="milestone-3">
+                    <div class="milestone-header">
+                        <span class="milestone-badge">Learning Milestone 03</span>
+                        <h3 class="milestone-title">Bài tập 2 - Bài 3:<br>Tổng quan về trí tuệ nhân tạo</h3>
+                    </div>
+                    
+                    <div class="milestone-body">
+                        <div class="accordion">
+                            <div class="accordion-item active">
+                                <div class="accordion-header">
+                                    <h4>Tổng quan dự án</h4>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-content">
+                                    <div class="grid-2-col">
+                                        <div>
+                                            <h5>1. Giới thiệu</h5>
+                                            <p>Trí tuệ nhân tạo (AI) đã trở thành công cụ không thể thiếu. Dự án này tập trung vào kỹ thuật viết câu lệnh (Prompt Engineering) để yêu cầu AI giải quyết các vấn đề chuyên sâu về Lập trình và Toán học.</p>
+                                            <h5>2. Mục tiêu học tập</h5>
+                                            <p>Hiểu được lý do tại sao các câu lệnh (prompt) ngắn gọn thường thất bại. Nắm được cách xây dựng prompt có cấu trúc chặt chẽ để tối ưu hóa đầu ra từ LLM.</p>
+                                        </div>
+                                        <div>
+                                            <h5>3. Kiến thức đạt được</h5>
+                                            <p>Kỹ năng Role-playing (Đóng vai), Chain-of-thought (Tư duy từng bước), và Output Formatting (Định dạng đầu ra). Hiểu bản chất các chủ đề: OOP trong Java, Trị riêng, Quy nạp toán học.</p>
+                                            <h5>4. Nội dung chính</h5>
+                                            <p>Thiết kế 3 phiên bản prompt cho 3 tác vụ học tập khác nhau. Phân tích sự khác biệt về chất lượng câu trả lời giữa "Prompt cơ bản" và "Prompt nâng cao".</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item">
+                                <div class="accordion-header">
+                                    <h4>Quá trình & Kết quả</h4>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-content">
+                                    <div class="grid-2-col">
+                                        <div>
+                                            <h5>5. Quá trình thực hiện</h5>
+                                            <p>Thử nghiệm các prompt thô với ChatGPT. Nhận thấy kết quả lan man, tôi đã tinh chỉnh lại bằng cách thêm bối cảnh (Ví dụ: Đóng vai gia sư, yêu cầu giải thích qua phép ẩn dụ, ép buộc định dạng hiển thị).</p>
+                                            <h5>6. Công cụ sử dụng</h5>
+                                            <p>ChatGPT, Notion (để so sánh và chụp ảnh màn hình phân tích).</p>
+                                        </div>
+                                        <div>
+                                            <h5>7. Kết quả đạt được</h5>
+                                            <p>AI đưa ra câu trả lời xuất sắc, có tính sư phạm cao, giải thích khái niệm trừu tượng thành hình ảnh trực quan dễ hiểu, đồng thời tuân thủ chính xác định dạng yêu cầu.</p>
+                                            <h5>10. Bài học rút ra</h5>
+                                            <p>AI không tự nhiên thông minh, nó phụ thuộc vào khả năng giao tiếp của con người. Viết prompt là thiết lập sự chỉ dẫn rõ ràng (Clarity & Specificity) và bối cảnh (Context).</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="milestone-footer">
+                            <h5>9. Tài liệu liên quan</h5>
+                            <button class="btn btn-primary open-pdf-btn" data-pdf="Baitap/bai3.pdf" data-title="Bài tập 3 - Tổng quan trí tuệ nhân tạo">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                Mở tài liệu PDF
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Milestone 4 -->
+                <article class="milestone-card reveal fade-up" id="milestone-4">
+                    <div class="milestone-header">
+                        <span class="milestone-badge">Learning Milestone 04</span>
+                        <h3 class="milestone-title">Bài tập 3 - Bài 4:<br>Giao tiếp và hợp tác trong môi trường số</h3>
+                    </div>
+                    
+                    <div class="milestone-body">
+                        <div class="accordion">
+                            <div class="accordion-item active">
+                                <div class="accordion-header">
+                                    <h4>Tổng quan dự án</h4>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-content">
+                                    <div class="grid-2-col">
+                                        <div>
+                                            <h5>1. Giới thiệu</h5>
+                                            <p>Dự án này là cơ hội thực hành kỹ năng làm việc nhóm trực tuyến thông qua việc lập trình chung một phần mềm nhỏ: "Chương trình Python tính điểm GPA cho sinh viên".</p>
+                                            <h5>2. Mục tiêu học tập</h5>
+                                            <p>Thành thạo việc trao đổi, phân công và theo dõi tiến độ qua mạng. Biết cách sử dụng nền tảng Cloud để cùng chỉnh sửa code một cách đồng bộ.</p>
+                                        </div>
+                                        <div>
+                                            <h5>3. Kiến thức đạt được</h5>
+                                            <p>Văn hóa giao tiếp trong môi trường ảo, cách thiết lập kho lưu trữ mã nguồn, và chia sẻ quyền truy cập tài liệu bảo mật.</p>
+                                            <h5>4. Nội dung chính</h5>
+                                            <p>Thiết lập nhóm chat trên Discord để bàn luận. Tổ chức code trên Google Colab để cả nhóm có thể chạy thử nghiệm Python. Lưu trữ và kiểm soát phiên bản thông qua GitHub.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item">
+                                <div class="accordion-header">
+                                    <h4>Quá trình & Kết quả</h4>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-content">
+                                    <div class="grid-2-col">
+                                        <div>
+                                            <h5>5. Quá trình thực hiện</h5>
+                                            <p>Nhóm tiến hành phân công mỗi người một module hàm Python. Liên tục trao đổi lỗi và góp ý qua kênh voice/text của Discord. Cuối cùng, tổng hợp và push code hoàn thiện lên GitHub.</p>
+                                            <h5>6. Công cụ sử dụng</h5>
+                                            <p>Discord (Giao tiếp), Google Colab (Soạn thảo và chạy code), GitHub (Lưu trữ và chia sẻ code).</p>
+                                        </div>
+                                        <div>
+                                            <h5>7. Kết quả đạt được</h5>
+                                            <p>Chương trình tính GPA hoạt động hoàn hảo. Sự phối hợp mượt mà đã xóa bỏ rào cản vật lý, cho thấy sức mạnh của mô hình làm việc cộng tác từ xa.</p>
+                                            <h5>10. Bài học rút ra</h5>
+                                            <p>Làm việc trực tuyến đòi hỏi tính kỷ luật cao và khả năng báo cáo tiến độ minh bạch. Công cụ trực tuyến chỉ phát huy tối đa khi có quy trình phân chia nhiệm vụ rõ ràng.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="milestone-footer">
+                            <h5>9. Tài liệu liên quan</h5>
+                            <button class="btn btn-primary open-pdf-btn" data-pdf="Baitap/bai4.pdf" data-title="Bài tập 4 - Giao tiếp trong môi trường số">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                Mở tài liệu PDF
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Milestone 5 -->
+                <article class="milestone-card reveal fade-up" id="milestone-5">
+                    <div class="milestone-header">
+                        <span class="milestone-badge">Learning Milestone 05</span>
+                        <h3 class="milestone-title">Bài tập 2 - Bài 5:<br>Sáng tạo nội dung số</h3>
+                    </div>
+                    
+                    <div class="milestone-body">
+                        <div class="accordion">
+                            <div class="accordion-item active">
+                                <div class="accordion-header">
+                                    <h4>Tổng quan dự án</h4>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-content">
+                                    <div class="grid-2-col">
+                                        <div>
+                                            <h5>1. Giới thiệu</h5>
+                                            <p>Cột mốc này kiểm tra năng lực tích hợp AI sinh tạo (Generative AI) vào một quy trình sáng tạo thực tế: Viết một bài Blog chuyên sâu về chủ đề "Tác động của Trí tuệ Nhân tạo đến ngành Giáo dục".</p>
+                                            <h5>2. Mục tiêu học tập</h5>
+                                            <p>Sử dụng kết hợp nhiều AI khác nhau cho các khâu riêng biệt (lên dàn ý, viết bài, sinh ảnh). Đảm bảo giữ được hơn 50% "dấu ấn cá nhân" trong sản phẩm cuối cùng.</p>
+                                        </div>
+                                        <div>
+                                            <h5>3. Kiến thức đạt được</h5>
+                                            <p>Quy trình "AI làm phụ tá, người làm chủ biên" (Co-pilot mode). Biết cách kiểm duyệt ảo giác AI và tự chỉnh sửa văn phong sáo rỗng.</p>
+                                            <h5>4. Nội dung chính</h5>
+                                            <p>Phân tích tích cực (cá nhân hóa học tập) và tiêu cực (gian lận, lười tư duy) của AI. Cung cấp quy trình làm việc gồm 3 công đoạn: Lập dàn ý (Gemini), Soạn nội dung (ChatGPT), Tạo ảnh minh họa (DALL-E).</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item">
+                                <div class="accordion-header">
+                                    <h4>Quá trình & Kết quả</h4>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-content">
+                                    <div class="grid-2-col">
+                                        <div>
+                                            <h5>5. Quá trình thực hiện</h5>
+                                            <p>Yêu cầu Gemini tạo dàn ý 5 phần, sau đó lược bỏ lại còn 3 luận điểm lõi. Sử dụng ChatGPT sinh nháp các đoạn văn, tôi trực tiếp cắt gọt, loại bỏ từ thừa và thêm các ví dụ thực tế (như Duolingo) vào.</p>
+                                            <h5>6. Công cụ sử dụng</h5>
+                                            <p>Google Gemini (Brainstorming), ChatGPT (Drafting), Midjourney/DALL-E 3 (Image Generation), Canva (Design).</p>
+                                        </div>
+                                        <div>
+                                            <h5>7. Kết quả đạt được</h5>
+                                            <p>Một bài viết Blog hoàn chỉnh mang tên "Trợ Lý Đắc Lực Hay Thách Thức Mới?", có văn phong mượt mà, luận điểm sắc bén và hình ảnh minh họa futuristic tuyệt đẹp.</p>
+                                            <h5>10. Bài học rút ra</h5>
+                                            <p>AI có thể giúp giải quyết "Hội chứng trang giấy trắng" trong vài giây, nhưng chính tư duy và sự trải nghiệm của con người mới là yếu tố tạo nên "linh hồn" cho nội dung.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="milestone-footer">
+                            <h5>9. Tài liệu liên quan</h5>
+                            <button class="btn btn-primary open-pdf-btn" data-pdf="Baitap/bai5.pdf" data-title="Bài tập 5 - Sáng tạo nội dung số">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                Mở tài liệu PDF
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Milestone 6 -->
+                <article class="milestone-card reveal fade-up" id="milestone-6">
+                    <div class="milestone-header">
+                        <span class="milestone-badge">Learning Milestone 06</span>
+                        <h3 class="milestone-title">Bài tập 4 - Bài 6:<br>An toàn và liêm chính học thuật trong môi trường số</h3>
+                    </div>
+                    
+                    <div class="milestone-body">
+                        <div class="accordion">
+                            <div class="accordion-item active">
+                                <div class="accordion-header">
+                                    <h4>Tổng quan dự án</h4>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-content">
+                                    <div class="grid-2-col">
+                                        <div>
+                                            <h5>1. Giới thiệu</h5>
+                                            <p>Đây là cột mốc tổng kết quan trọng nhất để rèn luyện nhân cách người học. Dự án phân tích giới hạn đạo đức và xây dựng các quy tắc khi sử dụng AI trong môi trường đại học (cụ thể tại VNU-UET).</p>
+                                            <h5>2. Mục tiêu học tập</h5>
+                                            <p>Nắm rõ ranh giới mong manh giữa "hỗ trợ hợp lý" và "gian lận". Nhận thức được tầm quan trọng của việc bảo vệ chất xám và duy trì năng lực tư duy độc lập.</p>
+                                        </div>
+                                        <div>
+                                            <h5>3. Kiến thức đạt được</h5>
+                                            <p>Quy chế liêm chính học thuật, vấn đề bản quyền (copyright) do AI sinh ra, và cách minh bạch thông tin khi nhận sự trợ giúp từ máy móc.</p>
+                                            <h5>4. Nội dung chính</h5>
+                                            <p>Phân tích thực tế một ví dụ về môn Vật lý đại cương (Định luật Gauss). Đánh giá lỗi "ảo giác" của AI khi xử lý toán học. Đúc kết bộ 6 nguyên tắc cốt lõi khi sử dụng AI học tập.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="accordion-item">
+                                <div class="accordion-header">
+                                    <h4>Quá trình & Kết quả</h4>
+                                    <span class="accordion-icon">+</span>
+                                </div>
+                                <div class="accordion-content">
+                                    <div class="grid-2-col">
+                                        <div>
+                                            <h5>5. Quá trình thực hiện</h5>
+                                            <p>Nghiên cứu văn bản quy định của nhà trường. Tiến hành thử nghiệm ép AI giải bài Vật lý, phân tích những điểm sai sót trong biểu diễn toán học của nó để chứng minh sự cần thiết của con người.</p>
+                                            <h5>6. Công cụ sử dụng</h5>
+                                            <p>Trình duyệt tra cứu quy chế, các công cụ LLM thử nghiệm.</p>
+                                        </div>
+                                        <div>
+                                            <h5>7. Kết quả đạt được</h5>
+                                            <p>Xây dựng thành công bộ "6 Trụ cột khi sử dụng AI": Tự chủ Tư duy (Brain First), Công cụ không thay thế, Kiểm chứng 100%, Trách nhiệm cuối cùng, Minh bạch, và Bảo mật dữ liệu.</p>
+                                            <h5>10. Bài học rút ra</h5>
+                                            <p>Lạm dụng AI có thể khiến "cơ bắp tư duy" bị teo đi. Công nghệ dù tiên tiến đến đâu cũng phải được kiểm soát bởi trách nhiệm và lòng trung thực của sinh viên.</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="milestone-footer">
+                            <h5>9. Tài liệu liên quan</h5>
+                            <button class="btn btn-primary open-pdf-btn" data-pdf="Baitap/bai6.pdf" data-title="Bài tập 6 - An toàn và liêm chính học thuật">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+                                Mở tài liệu PDF
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Digital Skills Growth Section -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <h2 class="section-title">Digital Skills Growth</h2>
+                    <p class="section-desc">Sự phát triển năng lực số thể hiện qua các kỹ năng thiết yếu trong kỷ nguyên AI.</p>
+                </div>
+                
+                <div class="skills-grid reveal fade-up">
+                    <!-- Skill Bars -->
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Digital Literacy</span>
+                            <span class="skill-percent">90%</span>
+                        </div>
+                        <div class="progress-bg">
+                            <div class="progress-bar" data-width="90%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">AI Literacy & Prompt Engineering</span>
+                            <span class="skill-percent">85%</span>
+                        </div>
+                        <div class="progress-bg">
+                            <div class="progress-bar" data-width="85%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Research Skills</span>
+                            <span class="skill-percent">80%</span>
+                        </div>
+                        <div class="progress-bg">
+                            <div class="progress-bar" data-width="80%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Collaboration Tools</span>
+                            <span class="skill-percent">95%</span>
+                        </div>
+                        <div class="progress-bg">
+                            <div class="progress-bar" data-width="95%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Content Creation (UI/Multimedia)</span>
+                            <span class="skill-percent">75%</span>
+                        </div>
+                        <div class="progress-bg">
+                            <div class="progress-bar" data-width="75%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span class="skill-name">Critical Thinking</span>
+                            <span class="skill-percent">88%</span>
+                        </div>
+                        <div class="progress-bg">
+                            <div class="progress-bar" data-width="88%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Reflection -->
+        <section id="reflection" class="reflection section bg-light">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <h2 class="section-title">Final Reflection</h2>
+                    <p class="section-desc">Nhìn lại hành trình và hướng tới tương lai.</p>
+                </div>
+                
+                <div class="reflection-content reveal fade-up">
+                    <div class="reflection-block">
+                        <h3>Điều học được & Kiến thức đạt được</h3>
+                        <p>Qua môn học này, tôi không chỉ học cách sử dụng các phần mềm, mà quan trọng hơn là học được "Tư duy số" (Digital Mindset). Tôi hiểu cách hệ thống hóa dữ liệu, khai thác sức mạnh của internet và đặc biệt là cách cộng tác cùng AI để giải quyết vấn đề hiệu quả hơn. Những kỹ năng như tìm kiếm thông tin, sử dụng GitHub, bảo mật thông tin đã trở thành phản xạ tự nhiên.</p>
+                    </div>
+
+                    <div class="reflection-block">
+                        <h3>Khó khăn gặp phải & Cách giải quyết</h3>
+                        <p>Thời gian đầu, việc đối mặt với lượng thông tin khổng lồ và sự thay đổi chóng mặt của các công cụ AI khiến tôi bị ngợp. Việc xác định tính chân thực của thông tin do AI tạo ra cũng là một thử thách. Tôi đã vượt qua bằng cách áp dụng phương pháp kiểm chứng CRAAP, luôn cross-check đa nguồn, và thiết lập kỷ luật trong việc học từng công cụ một cách có hệ thống thay vì chạy theo xu hướng.</p>
+                    </div>
+
+                    <div class="reflection-block highlight-block">
+                        <h3>Thành tựu nổi bật & Định hướng tương lai</h3>
+                        <p>Thành tựu lớn nhất là xây dựng được bộ nguyên tắc cá nhân vững vàng khi dùng AI và thói quen làm việc năng suất cao. Tôi đã có thể tự tay phân tích dữ liệu, làm việc nhóm trực tuyến hiệu quả, và làm chủ công cụ AI. Trong tương lai, tôi sẽ tiếp tục đào sâu vào kỹ năng lập trình, áp dụng tư duy thiết kế phần cứng, và luôn giữ vững tinh thần học tập suốt đời (Lifelong Learning).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Learning Resources (List view shortcut) -->
+        <section id="resources" class="resources section">
+            <div class="container">
+                <div class="section-header reveal fade-up">
+                    <h2 class="section-title">Kho Tài Liệu</h2>
+                    <p class="section-desc">Tổng hợp các minh chứng và tài liệu PDF của toàn bộ hành trình.</p>
+                </div>
+                
+                
+
+                <div class="resource-grid reveal fade-up" id="resourceGrid">
+                    <div class="resource-item">
+                        <div class="resource-icon">📄</div>
+                        <div class="resource-info">
+                            <h4>bai1.pdf</h4>
+                            <span>Máy tính và thiết bị ngoại vi</span>
+                        </div>
+                        <button class="btn-icon open-pdf-btn" data-pdf="Baitap/bai1.pdf" data-title="Bài tập 1" aria-label="Xem tài liệu">👁️</button>
+                    </div>
+                    <div class="resource-item">
+                        <div class="resource-icon">📄</div>
+                        <div class="resource-info">
+                            <h4>bai2.pdf</h4>
+                            <span>Khai thác dữ liệu</span>
+                        </div>
+                        <button class="btn-icon open-pdf-btn" data-pdf="Baitap/bai2.pdf" data-title="Bài tập 2" aria-label="Xem tài liệu">👁️</button>
+                    </div>
+                    <div class="resource-item">
+                        <div class="resource-icon">📄</div>
+                        <div class="resource-info">
+                            <h4>bai3.pdf</h4>
+                            <span>Tổng quan về trí tuệ nhân tạo</span>
+                        </div>
+                        <button class="btn-icon open-pdf-btn" data-pdf="Baitap/bai3.pdf" data-title="Bài tập 3" aria-label="Xem tài liệu">👁️</button>
+                    </div>
+                    <div class="resource-item">
+                        <div class="resource-icon">📄</div>
+                        <div class="resource-info">
+                            <h4>bai4.pdf</h4>
+                            <span>Giao tiếp và hợp tác</span>
+                        </div>
+                        <button class="btn-icon open-pdf-btn" data-pdf="Baitap/bai4.pdf" data-title="Bài tập 4" aria-label="Xem tài liệu">👁️</button>
+                    </div>
+                    <div class="resource-item">
+                        <div class="resource-icon">📄</div>
+                        <div class="resource-info">
+                            <h4>bai5.pdf</h4>
+                            <span>Sáng tạo nội dung số</span>
+                        </div>
+                        <button class="btn-icon open-pdf-btn" data-pdf="Baitap/bai5.pdf" data-title="Bài tập 5" aria-label="Xem tài liệu">👁️</button>
+                    </div>
+                    <div class="resource-item">
+                        <div class="resource-icon">📄</div>
+                        <div class="resource-info">
+                            <h4>bai6.pdf</h4>
+                            <span>An toàn và liêm chính học thuật</span>
+                        </div>
+                        <button class="btn-icon open-pdf-btn" data-pdf="Baitap/bai6.pdf" data-title="Bài tập 6" aria-label="Xem tài liệu">👁️</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-profile">
+                    <img src="img/avt.jpg" alt="Avatar Footer" class="avatar-footer" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 100 100\'><circle cx=\'50\' cy=\'50\' r=\'50\' fill=\'%23813C4E\'/></svg>'">
+                    <div>
+                        <h3>Sinh viên Kỹ thuật Máy tính</h3>
+                        <p>Portfolio Nhập môn Công nghệ số & Ứng dụng AI</p>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <a href="#hero">Trang chủ</a>
+                    <a href="#journey">Hành trình</a>
+                    <a href="#resources">Tài liệu</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+            </div>
+        </div>
+        <button class="back-to-top" id="backToTop" aria-label="Lên đầu trang">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+        </button>
+    </footer>
+
+    <!-- PDF Viewer Modal -->
+    <div class="modal" id="pdfModal" aria-hidden="true" role="dialog">
+        <div class="modal-overlay" data-close="true"></div>
+        <div class="modal-content pdf-modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title" id="pdfModalTitle">Learning Resource Viewer</h3>
+                <div class="modal-actions">
+                    <button class="btn-icon" id="pdfFullscreenBtn" title="Fullscreen">⛶</button>
+                    <a href="#" class="btn-icon" id="pdfDownloadBtn" download title="Download">⬇</a>
+                    <a href="#" target="_blank" class="btn-icon" id="pdfNewTabBtn" title="Open in New Tab">↗</a>
+                    <button class="btn-icon modal-close" data-close="true" aria-label="Close modal">✕</button>
+                </div>
+            </div>
+            <div class="modal-body">
+                <div class="pdf-loader">Đang tải tài liệu...</div>
+                <iframe id="pdfViewer" class="pdf-viewer" src="" title="PDF Viewer"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Gallery Modal -->
+    <div class="modal" id="galleryModal" aria-hidden="true" role="dialog">
+        <div class="modal-overlay" data-close="true"></div>
+        <div class="modal-content gallery-modal-content">
+            <button class="btn-icon modal-close gallery-close" data-close="true" aria-label="Close">✕</button>
+            <img src="" alt="Gallery Image" id="galleryImage" class="gallery-full-img">
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
